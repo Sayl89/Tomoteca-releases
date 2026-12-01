@@ -8,18 +8,13 @@ This page is for downloading and using Tomoteca. The source code is not public.
 
 ## Download
 
-Get the latest version from **[Releases](../../releases/latest)**. Requires 64-bit Windows 10 or 11.
-
-| File | For |
-| --- | --- |
-| `Tomoteca-Setup-<version>.exe` | **Recommended.** Normal installation, updates itself |
-| `Tomoteca-Portable-<version>.exe` | Runs without installing, for example from a USB stick. It tells you when there's a new version, but you download it yourself |
+Download **`Tomoteca-Setup-<version>.exe`** from **[Releases](../../releases/latest)** and run it. Requires 64-bit Windows 10 or 11. The other files on that page (`latest.yml`, `.blockmap`) are used by automatic updates: you don't need them.
 
 Tomoteca isn't digitally signed yet: Windows may show “Windows protected your PC”. Choose **More info** and then **Run anyway**.
 
 ## Updates
 
-The installed version checks for updates when it starts and every few hours. It downloads only the parts that changed, usually a few MB, in the background. When it's ready, a message appears at the bottom left: click **Restart and update**, or simply close Tomoteca and the update installs itself.
+Tomoteca checks for updates when it starts and every few hours. It downloads only the parts that changed, usually a few MB, in the background. When it's ready, a message appears at the bottom left: click **Restart and update**, or simply close Tomoteca and the update installs itself.
 
 You can check by hand or turn automatic updates off in **Folder and appearance**.
 
@@ -54,6 +49,8 @@ Machine translation helps you understand a page; it doesn't replace an official 
 
 ## Shared libraries
 
+**Step by step: [Shared library with Google Drive](GOOGLE-DRIVE.md)** (it also covers OneDrive and Dropbox).
+
 You can share a library with your gaming group through a folder that Google Drive, OneDrive, Dropbox or a NAS keeps in sync. No accounts are needed: permissions are handled by the service you already use.
 
 - Open the menu under the Tomoteca name, top left: **New shared library** to create one, **Open shared library** to join one that was shared with you.
@@ -61,7 +58,6 @@ You can share a library with your gaming group through a folder that Google Driv
 - Ratings, reading status, comments and bookmarks are shared only if you choose to, signed with your name. Notes, favorites and the page you reached always stay private.
 - If two people change the same thing at the same time, Tomoteca shows both versions and lets you choose. Deleted manuals go to a trash that anyone can restore from.
 
-With Google Drive, whoever is invited must add the shared folder to their own Drive (**Organize → Add shortcut**), otherwise it doesn't reach their computer.
 
 ## Fair use
 
@@ -82,7 +78,9 @@ Tomoteca has no accounts and sends nothing about you or your manuals. It connect
 
 ## Where your data lives
 
-Everything is in `C:\Users\<name>\Tomoteca`. To back up, copy that folder while Tomoteca is closed. To move it: **Folder and appearance → Change folder**. Uninstalling Tomoteca doesn't delete your manuals.
+Everything is in `C:\Users\<name>\Tomoteca`. To back up, copy that folder while Tomoteca is closed. To move it: **Folder and appearance → Change folder**.
+
+**Uninstalling or updating Tomoteca never deletes your manuals**, notes or settings: they live outside the program folder, and Tomoteca refuses to put the library inside it. If you reinstall, you'll find everything where you left it.
 
 ## Problems and suggestions
 

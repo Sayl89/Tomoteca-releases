@@ -8,18 +8,13 @@ Questa pagina serve a scaricare e usare Tomoteca. Il codice sorgente non è pubb
 
 ## Scaricare
 
-Scarica l'ultima versione da **[Releases](../../releases/latest)**. Serve Windows 10 o 11 a 64 bit.
-
-| File | Per chi |
-| --- | --- |
-| `Tomoteca-Setup-<versione>.exe` | **Consigliato.** Installazione normale, si aggiorna da sola |
-| `Tomoteca-Portable-<versione>.exe` | Si avvia senza installare, per esempio da una chiavetta. Ti avvisa quando c'è una versione nuova, ma la scarichi tu |
+Scarica **`Tomoteca-Setup-<versione>.exe`** da **[Releases](../../releases/latest)** e avvialo. Serve Windows 10 o 11 a 64 bit. Gli altri file della pagina (`latest.yml`, `.blockmap`) servono agli aggiornamenti automatici: non ti servono.
 
 Tomoteca non ha ancora una firma digitale: Windows può mostrare «PC protetto». Scegli **Ulteriori informazioni** e poi **Esegui comunque**.
 
 ## Aggiornamenti
 
-La versione installata controlla gli aggiornamenti all'avvio e ogni qualche ora. Scarica in sottofondo solo le parti cambiate, di solito pochi MB. Quando è pronta compare un avviso in basso a sinistra: clicca **Riavvia e aggiorna**, oppure chiudi Tomoteca e l'aggiornamento si installa da solo.
+Tomoteca controlla gli aggiornamenti all'avvio e ogni qualche ora. Scarica in sottofondo solo le parti cambiate, di solito pochi MB. Quando è pronta compare un avviso in basso a sinistra: clicca **Riavvia e aggiorna**, oppure chiudi Tomoteca e l'aggiornamento si installa da solo.
 
 Puoi controllare a mano o spegnere gli aggiornamenti automatici da **Cartella e aspetto**.
 
@@ -54,6 +49,8 @@ La traduzione automatica aiuta a capire una pagina; non sostituisce una traduzio
 
 ## Librerie condivise
 
+**Passo per passo: [Libreria condivisa con Google Drive](GOOGLE-DRIVE.it.md)** (vale anche per OneDrive e Dropbox).
+
 Puoi condividere una libreria con il tuo gruppo di gioco tramite una cartella che Google Drive, OneDrive, Dropbox o un NAS tengono sincronizzata. Non servono account: i permessi li gestisce il servizio che già usi.
 
 - Apri il menu sotto il nome Tomoteca, in alto a sinistra: **Nuova libreria condivisa** per crearne una, **Apri libreria condivisa** per entrare in una che qualcuno ha condiviso con te.
@@ -61,7 +58,6 @@ Puoi condividere una libreria con il tuo gruppo di gioco tramite una cartella ch
 - Voti, stato di lettura, commenti e segnalibri si condividono solo se lo scegli, firmati con il tuo nome. Note, preferiti e pagina raggiunta restano sempre privati.
 - Se due persone cambiano la stessa cosa nello stesso momento, Tomoteca mostra entrambe le versioni e fa scegliere. I manuali eliminati finiscono in un cestino da cui chiunque può ripristinarli.
 
-Con Google Drive, chi viene invitato deve aggiungere la cartella condivisa al proprio Drive (**Organizza → Aggiungi scorciatoia**), altrimenti non arriva sul suo computer.
 
 ## Uso corretto
 
@@ -82,7 +78,9 @@ Tomoteca non ha account e non invia nulla su di te o sui tuoi manuali. Si colleg
 
 ## Dove stanno i dati
 
-Tutto è in `C:\Users\<nome>\Tomoteca`. Per un backup copia quella cartella a programma chiuso. Per spostarla: **Cartella e aspetto → Cambia cartella**. Disinstallare Tomoteca non cancella i tuoi manuali.
+Tutto è in `C:\Users\<nome>\Tomoteca`. Per un backup copia quella cartella a programma chiuso. Per spostarla: **Cartella e aspetto → Cambia cartella**.
+
+**Disinstallare o aggiornare Tomoteca non cancella mai i tuoi manuali**, né note e impostazioni: stanno fuori dalla cartella del programma, e Tomoteca non permette di mettere la libreria lì dentro. Se reinstalli, ritrovi tutto com'era.
 
 ## Problemi e suggerimenti
 
