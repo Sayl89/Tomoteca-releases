@@ -8,7 +8,7 @@ Questa pagina serve a scaricare e usare Tomoteca. Il codice sorgente non è pubb
 
 ## Scaricare
 
-Scarica **`Tomoteca-Setup-<versione>.exe`** da **[Releases](../../releases/latest)** e avvialo. Serve Windows 10 o 11 a 64 bit. Gli altri file della pagina (`latest.yml`, `.blockmap`) servono agli aggiornamenti automatici: non ti servono.
+Scarica **`Tomoteca-Setup-<versione>.exe`** da **[Releases](../../releases/latest)** e avvialo. Serve Windows 10 o 11 a 64 bit. Durante l'installazione puoi scegliere dove mettere il programma; Tomoteca si installa sempre in una sua cartella `Tomoteca` dentro quella scelta. Gli altri file della pagina (`latest.yml`, `.blockmap`) servono agli aggiornamenti automatici: non ti servono.
 
 Tomoteca non ha ancora una firma digitale: Windows può mostrare «PC protetto». Scegli **Ulteriori informazioni** e poi **Esegui comunque**.
 
@@ -80,7 +80,7 @@ Tomoteca non ha account e non invia nulla su di te o sui tuoi manuali. Si colleg
 
 Tutto è in `C:\Users\<nome>\Tomoteca`. Per un backup copia quella cartella a programma chiuso. Per spostarla: **Cartella e aspetto → Cambia cartella**.
 
-**Disinstallare o aggiornare Tomoteca non cancella mai i tuoi manuali**, né note e impostazioni: stanno fuori dalla cartella del programma, e Tomoteca non permette di mettere la libreria lì dentro. Se reinstalli, ritrovi tutto com'era.
+**Disinstallare o aggiornare Tomoteca non cancella mai i tuoi manuali**, né note e impostazioni: stanno fuori dalla cartella del programma, la disinstallazione toglie solo i file che aveva installato (mai altro di quella cartella) e Tomoteca tiene libreria e programma in cartelle separate. Se reinstalli, ritrovi tutto com'era.
 
 ## Problemi e suggerimenti
 

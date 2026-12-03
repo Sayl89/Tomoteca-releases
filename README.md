@@ -8,7 +8,7 @@ This page is for downloading and using Tomoteca. The source code is not public.
 
 ## Download
 
-Download **`Tomoteca-Setup-<version>.exe`** from **[Releases](../../releases/latest)** and run it. Requires 64-bit Windows 10 or 11. The other files on that page (`latest.yml`, `.blockmap`) are used by automatic updates: you don't need them.
+Download **`Tomoteca-Setup-<version>.exe`** from **[Releases](../../releases/latest)** and run it. Requires 64-bit Windows 10 or 11. During installation you can choose where to put the program; Tomoteca always installs into its own `Tomoteca` folder there. The other files on that page (`latest.yml`, `.blockmap`) are used by automatic updates: you don't need them.
 
 Tomoteca isn't digitally signed yet: Windows may show “Windows protected your PC”. Choose **More info** and then **Run anyway**.
 
@@ -80,7 +80,7 @@ Tomoteca has no accounts and sends nothing about you or your manuals. It connect
 
 Everything is in `C:\Users\<name>\Tomoteca`. To back up, copy that folder while Tomoteca is closed. To move it: **Folder and appearance → Change folder**.
 
-**Uninstalling or updating Tomoteca never deletes your manuals**, notes or settings: they live outside the program folder, and Tomoteca refuses to put the library inside it. If you reinstall, you'll find everything where you left it.
+**Uninstalling or updating Tomoteca never deletes your manuals**, notes or settings: they live outside the program folder, the uninstaller removes only the files it installed (never anything else in the folder), and Tomoteca keeps the library and the program in separate folders. If you reinstall, you'll find everything where you left it.
 
 ## Problems and suggestions
 
