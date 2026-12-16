@@ -8,6 +8,8 @@ This page is for downloading and using Tomoteca. The source code is not public.
 
 ## Download
 
+**On Android** phones and tablets, see **[Tomoteca for Android](ANDROID.md)**. The rest of this page is about Windows.
+
 Download **`Tomoteca-Setup-<version>.exe`** from **[Releases](../../releases/latest)** and run it. Requires 64-bit Windows 10 or 11. During installation you can choose where to put the program; Tomoteca always installs into its own `Tomoteca` folder there. The other files on that page (`latest.yml`, `.blockmap`) are used by automatic updates: you don't need them.
 
 Tomoteca isn't digitally signed yet: Windows may show “Windows protected your PC”. Choose **More info** and then **Run anyway**.

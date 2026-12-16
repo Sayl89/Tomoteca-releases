@@ -8,6 +8,8 @@ Questa pagina serve a scaricare e usare Tomoteca. Il codice sorgente non è pubb
 
 ## Scaricare
 
+**Su telefoni e tablet Android** vedi **[Tomoteca per Android](ANDROID.it.md)**. Il resto di questa pagina riguarda Windows.
+
 Scarica **`Tomoteca-Setup-<versione>.exe`** da **[Releases](../../releases/latest)** e avvialo. Serve Windows 10 o 11 a 64 bit. Durante l'installazione puoi scegliere dove mettere il programma; Tomoteca si installa sempre in una sua cartella `Tomoteca` dentro quella scelta. Gli altri file della pagina (`latest.yml`, `.blockmap`) servono agli aggiornamenti automatici: non ti servono.
 
 Tomoteca non ha ancora una firma digitale: Windows può mostrare «PC protetto». Scegli **Ulteriori informazioni** e poi **Esegui comunque**.
